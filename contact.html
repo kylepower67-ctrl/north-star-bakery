@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact and Pre-orders | North Star Bakery</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main">Skip to main content</a>
+  <header>
+    <img src="Bakery_c/bakery-logo_c.png" width="110" alt="North Star Bakery">
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About the Bakery</a></li>
+        <li><a href="contact.html" aria-current="page">Contact and Pre-orders</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <h1>Contact and Pre-orders</h1>
+    <section>
+      <h2>Visit the counter</h2>
+      <p>Find us at 18 Maple Street, across from the neighborhood market. Tuesday through Saturday, 7 a.m. to 3 p.m. We are closed Sunday and Monday.</p>
+    </section>
+    <section>
+      <h2>Ask a question or request a pickup</h2>
+      <p>Fields marked required must be completed. For a pre-order, include a pickup date. The bakery will confirm availability by email.</p>
+      <form method="post">
+        <fieldset>
+          <legend>Your contact information</legend>
+          <p><label for="name">Name (required)</label>
+            <input id="name" name="name" autocomplete="name" required></p>
+          <p><label for="email">Email (required)</label>
+            <input id="email" name="email" type="email" autocomplete="email" required></p>
+        </fieldset>
+        <fieldset>
+          <legend>Your bakery request</legend>
+          <p><label for="kind">Request type (required)</label>
+            <select id="kind" name="kind" required>
+              <option value="">Choose a request type</option>
+              <option value="preorder">Pre-order</option>
+              <option value="question">General question</option>
+            </select></p>
+          <p><label for="pickup">Preferred pickup date (for pre-orders)</label>
+            <input id="pickup" name="pickup" type="date"></p>
+          <p><label for="details">Items and quantities, or your question (required)</label>
+            <textarea id="details" name="details" required></textarea></p>
+          <p><label for="allergy">Allergy notes (optional)</label>
+            <textarea id="allergy" name="allergy"></textarea></p>
+        </fieldset>
+        <button type="submit">Send bakery request</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>North Star Bakery · Maple Street</p>
+  </footer>
+</body>
+</html>
